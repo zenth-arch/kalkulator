@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <label for=""></label>
+    <div id="kalkulator">
+        <input type="text" id="display" disabled>
+            <div id="button">
+                <button class="tombol angka" onclick="tombolAngka('7')">7</button>
+                <button class="tombol angka" onclick="tombolAngka('8')">8</button>
+                <button class="tombol angka" onclick="tombolAngka('9')">9</button>
+                <button class="tombol operator" onclick="tombolAngka('/')">/</button>
+                <button class="tombol angka" onclick="tombolAngka('4')">4</button>
+                <button class="tombol angka" onclick="tombolAngka('5')">5</button>
+                <button class="tombol angka" onclick="tombolAngka('6')">6</button>
+                <button class="tombol operator" onclick="tombolAngka('*')">X</button>
+                <button class="tombol angka" onclick="tombolAngka('1')">1</button>
+                <button class="tombol angka" onclick="tombolAngka('2')">2</button>
+                <button class="tombol angka" onclick="tombolAngka('3')">3</button>
+                <button class="tombol operator" onclick="tombolAngka('-')">-</button>
+                <button class="tombol angka" onclick="tombolAngka('0')">0</button>
+                <button class="tombol angka" onclick="tombolAngka('.')">.</button>
+                <button class="tombol operator" onclick="hasilAngka()">=</button>
+                <button class="tombol operator" onclick="tombolAngka('+')">+</button>
+                <button class="Reset" onclick="tombolReset('')">CLEAR</button>
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
